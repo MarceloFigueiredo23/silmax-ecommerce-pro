@@ -172,11 +172,15 @@
     .case-visual .case-img-wrap {
       display: flex; align-items: center; justify-content: center;
       min-height: clamp(96px, 15vh, 130px);
-      background: linear-gradient(160deg, rgba(255,255,255,0.12), rgba(0,0,0,0.25));
+      padding: 1rem 1.15rem;
+      background: rgba(255,255,255,0.97);
     }
-    .case-mark {
-      font-family: Outfit, sans-serif; font-weight: 800; font-size: clamp(1.35rem, 3vh, 1.85rem);
-      letter-spacing: 0.04em; color: #fff;
+    .case-visual .case-img-wrap img {
+      width: auto; height: auto;
+      max-width: min(220px, 78%);
+      max-height: clamp(52px, 9vh, 72px);
+      object-fit: contain; object-position: center;
+      display: block;
     }
     .case-visual .case-meta { padding: 0.6rem 0.7rem 0.75rem; flex: 1; }
     .case-visual h3 { font-size: 0.98rem; margin-bottom: 0.15rem; }
@@ -305,7 +309,9 @@
         <p class="lead">Referência do padrão de e-commerce que entregamos: vitrine, checkout e operação prontos para vender.</p>
         <div class="grid-cases-3">
           <a class="case-visual" href="https://loja.tecmaf.com.br/" target="_blank" rel="noopener">
-            <div class="case-img-wrap"><span class="case-mark">TEC</span></div>
+            <div class="case-img-wrap">
+              <img src="assets/logo-case-tecmaf.png" alt="Tecmaf" />
+            </div>
             <div class="case-meta">
               <h3>Tecmaf</h3>
               <p>Industrial · spindles e automação CNC</p>
@@ -313,7 +319,9 @@
             </div>
           </a>
           <a class="case-visual" href="https://loja.hpl.com.br/" target="_blank" rel="noopener">
-            <div class="case-img-wrap"><span class="case-mark">HPL</span></div>
+            <div class="case-img-wrap">
+              <img src="assets/logo-case-hpl.png" alt="HPL" />
+            </div>
             <div class="case-meta">
               <h3>HPL</h3>
               <p>Iluminação e áudio profissional</p>
@@ -321,7 +329,9 @@
             </div>
           </a>
           <a class="case-visual" href="https://www.paraisodosmotores.com.br/" target="_blank" rel="noopener">
-            <div class="case-img-wrap"><span class="case-mark">PDM</span></div>
+            <div class="case-img-wrap">
+              <img src="assets/logo-case-pdm.png" alt="Paraíso dos Motores" />
+            </div>
             <div class="case-meta">
               <h3>Paraíso dos Motores</h3>
               <p>Máquinas e equipamentos · B2B</p>
